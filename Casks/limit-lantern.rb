@@ -1,6 +1,6 @@
 cask "limit-lantern" do
-  version "0.2.1"
-  sha256 "4ee413eef354086ade4ae116b6dc01d1303a7800af005ca81526c34f4d4f0129"
+  version "0.2.2"
+  sha256 "f21936f205141e92865e6bb0e6d8195e6e31149b8e656cf6e8a912e4b199ac4c"
 
   url "https://github.com/RajThakar70/limit-lantern/releases/download/v#{version}/LimitLantern-#{version}.zip"
   name "Limit Lantern"
