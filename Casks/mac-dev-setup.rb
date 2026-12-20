@@ -1,6 +1,6 @@
 cask "mac-dev-setup" do
-  version "0.1.0"
-  sha256 "6467395a424845f33193c5f1f13bd34f7fd2c34df21d3736309790aa7b53e56a"
+  version "0.1.1"
+  sha256 "c12071c2a287b64914f8a2c7c72e458da705d9c14c007299cb003831fdafaaf5"
 
   url "https://github.com/RajThakar70/mac-dev-setup-bash/releases/download/v#{version}/Mac-Dev-Setup-#{version}.zip"
   name "Mac Dev Setup"
@@ -8,7 +8,7 @@ cask "mac-dev-setup" do
   homepage "https://github.com/RajThakar70/mac-dev-setup-bash"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Mac Dev Setup.app"
 
