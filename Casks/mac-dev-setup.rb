@@ -1,6 +1,6 @@
 cask "mac-dev-setup" do
-  version "0.1.1"
-  sha256 "c12071c2a287b64914f8a2c7c72e458da705d9c14c007299cb003831fdafaaf5"
+  version "0.1.2"
+  sha256 "228d865f554c30c55ba07acd409a5aa2d17b4704ea64cadd9ecb57c616783a61"
 
   url "https://github.com/RajThakar70/mac-dev-setup-bash/releases/download/v#{version}/Mac-Dev-Setup-#{version}.zip"
   name "Mac Dev Setup"
